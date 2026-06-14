@@ -1,0 +1,74 @@
+RUBRICS
+KOMBO UNIVERSE – Online Multiplayer Fighting Platform
+
+S.No	Atomic Evaluation Criterion
+
+1	The submitted project contains separate frontend and backend directories with all required files to install and run the application independently.
+
+2	A new user can register by providing the required details, and the account is stored successfully for future login.
+
+3	A registered user can log in with valid credentials and is redirected to the main dashboard after successful authentication.
+
+4	Entering invalid login credentials displays an error message without granting access to protected pages.
+
+5	A signed in user remains authenticated after refreshing the browser until logging out or the session expires.
+
+6	Unauthenticated users attempting to access protected pages directly are redirected to the login page.
+
+7	The home page displays navigation links for Home, Story Mode, Characters, Shop, Leaderboard, Profile, and Settings.
+
+8	Every primary navigation link opens the correct page without broken routes or blank screens.
+
+9	The character selection page clearly distinguishes unlocked fighters from locked fighters.
+
+10	Selecting an unlocked fighter updates the active player selection before entering a battle.
+
+11	Each locked fighter displays the required KOMBO Coin cost before it can be purchased.
+
+12	The Character Creator allows players to save a custom fighter after selecting predefined appearance options, a fighting style, and an ultimate ability.
+
+13	A saved custom fighter appears in the character selection page after creation.
+
+14	Story Mode contains multiple chapters, with only the first chapter available for a newly created player account.
+
+15	Completing a story chapter unlocks the next chapter in the campaign sequence.
+
+16	Starting a battle loads the selected fighter, opponent, arena, and battle interface successfully.
+
+17	The battle interface displays separate health bars, a match timer, and an ultimate ability meter for the active fighters.
+
+18	Completing a battle displays the winner, KOMBO Coins earned, experience gained, and a button to continue. 
+
+19	The player begins a newly created game account with an initial balance of exactly 200 KOMBO Coins.
+
+20	Winning a battle increases the player's KOMBO Coin balance according to the configured reward system.
+
+21	Purchasing a locked fighter deducts the required number of KOMBO Coins and immediately unlocks that fighter.
+
+22	The in-game shop allows players to purchase fighters, battle arenas, cosmetic skins, and special abilities.
+
+23	Purchased items become available immediately after a successful transaction without requiring the player to restart the application.
+
+24	The player profile displays the username, avatar, current level, KOMBO Coin balance, win-loss record, and achievement progress.
+
+25	The leaderboard displays player rankings using stored game statistics and updates after completed matches.
+
+26	The gallery displays unlocked fighters, battle arenas, achievements, and story content based on the player's progress.
+
+27	Each battle arena can be selected from the arena selection page before starting a match.
+
+28	The application stores player progress, unlocked content, purchased items, and customization data in the database.
+
+29	Player progress remains available after signing out and signing back into the same account.
+
+30	The backend provides authenticated API endpoints for user accounts, player progress, shop purchases, and game data.
+
+31	The application supports real-time multiplayer battles using Socket.IO with synchronized gameplay between connected players.
+
+32	The interface remains functional and readable across desktop, tablet, and mobile screen sizes without overlapping or inaccessible elements.
+
+33	The project includes a README.md file containing installation steps, environment configuration, setup instructions, and commands required to run both the frontend and backend.
+
+34	The submitted source code follows a modular folder structure with separate directories for frontend, backend, assets, components, routes, controllers, and database models.
+
+35	The complete application can be installed, configured, and launched successfully by following the provided documentation without requiring undocumented setup steps.                         |
